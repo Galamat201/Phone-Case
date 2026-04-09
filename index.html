@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 13 Cases | Барлығы 800 ₸</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #0071e3;
+            --danger: #ff3b30;
+            --dark: #050505;
+            --card-bg: #121212;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--dark);
+            color: white;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* --- Header --- */
+        nav {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: rgba(0,0,0,0.8); backdrop-filter: blur(15px);
+            padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .container { max-width: 1100px; margin: auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 22px; font-weight: 900; color: white; text-decoration: none; }
+        
+        .stock-tag {
+            background: var(--danger); color: white; padding: 8px 15px;
+            border-radius: 5px; font-weight: 800; animation: blink 1s infinite;
+            font-size: 14px;
+        }
+
+        @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+
+        /* --- Hero --- */
+        .hero {
+            height: 60vh; display: flex; flex-direction: column; justify-content: center;
+            align-items: center; text-align: center;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #050505 100%);
+            padding-top: 80px;
+        }
+        .hero h1 { font-size: 4rem; margin: 0; letter-spacing: -2px; }
+        .hero .promo { font-size: 2rem; color: var(--primary); font-weight: 900; margin: 10px 0; }
+
+        /* --- Grid --- */
+        .catalog { padding: 50px 20px; max-width: 1100px; margin: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        
+        .card {
+            background: var(--card-bg); border-radius: 20px; padding: 20px;
+            text-align: center; transition: 0.4s; border: 1px solid #222;
+            position: relative;
+        }
+        .card:hover { transform: translateY(-10px); border-color: var(--primary); }
+        .card img { width: 100%; border-radius: 15px; margin-bottom: 15px; transition: 0.3s; }
+        
+        .price-label { font-size: 28px; font-weight: 900; color: white; margin-bottom: 15px; }
+        
+        .btn-buy {
+            background: var(--primary); color: white; text-decoration: none;
+            padding: 12px 0; width: 100%; display: block; border-radius: 10px;
+            font-weight: 700; transition: 0.3s;
+        }
+        .btn-buy:hover { background: #005bb5; transform: scale(1.02); }
+
+        .last-item { color: var(--danger); font-size: 12px; font-weight: 700; margin-top: 10px; text-transform: uppercase; }
+
+        footer { padding: 40px; text-align: center; opacity: 0.5; font-size: 14px; }
+
+        /* Мұздатылған эффект анимациясы */
+        [data-aos] { pointer-events: none; }
+        .aos-animate { pointer-events: auto; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">IPHONE 13 SHOP</a>
+            <div class="stock-tag">СОҢҒЫ 6 ДАНА ҚАЛДЫ!</div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <p data-aos="fade-down">iPhone 13 Premium Cases</p>
+        <h1 data-aos="zoom-in">КЕЗ КЕЛГЕНІ</h1>
+        <div class="promo" data-aos="fade-up">800 ТЕҢГЕ</div>
+    </section>
+
+    <section class="catalog">
+        <div class="grid">
+            <!-- Case 1 -->
+            <div class="card" data-aos="fade-up">
+                <img src="WhatsApp Image 2026-04-09 at 16.55.27.jpeg" alt="Case">
+                <h3>Harry Potter Iphone 16</h3>
+                <div class="price-label">800 ₸</div>
+                <a href="https://wa.me/87076498745" class="btn-buy">САТЫП АЛУ</a>
+                <div class="last-item">Тек 1 дана қалды!</div>
+            </div>
+
+            <!-- Case 2 -->
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <img src="WhatsApp Image 2026-04-09 at 16.55.28 (1).jpeg" alt="Case">
+                <h3>Panda Iphone 13</h3>
+                <div class="price-label">800 ₸</div>
+                <a href="https://wa.me/87076498745" class="btn-buy">САТЫП АЛУ</a>
+                <div class="last-item">Тек 1 дана қалды!</div>
+            </div>
+
+            <!-- Case 3 -->
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <img src="WhatsApp Image 2026-04-09 at 16.55.28 (2).jpeg" alt="Case">
+                <h3>Nick Iphone 13</h3>
+                <div class="price-label">800 ₸</div>
+                <a href="https://wa.me/87076498745" class="btn-buy">САТЫП АЛУ</a>
+                <div class="last-item">Тек 1 дана қалды!</div>
+            </div>
+
+            <!-- Case 4 -->
+            <div class="card" data-aos="fade-up">
+                <img src="WhatsApp Image 2026-04-09 at 16.55.28 (3).jpeg" alt="Case">
+                <h3>Mountain Iphone 13</h3>
+                <div class="price-label">800 ₸</div>
+                <a href="https://wa.me/87076498745" class="btn-buy">САТЫП АЛУ</a>
+                <div class="last-item">Тек 1 дана қалды!</div>
+            </div>
+
+            <!-- Case 5 -->
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <img src="WhatsApp Image 2026-04-09 at 16.55.28 (4).jpeg" alt="Case">
+                <h3>White Girl Iphone 13</h3>
+                <div class="price-label">800 ₸</div>
+                <a href="https://wa.me/87076498745" class="btn-buy">САТЫП АЛУ</a>
+                <div class="last-item">Тек 1 дана қалды!</div>
+            </div>
+
+            <!-- Case 6 -->
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <img src="WhatsApp Image 2026-04-09 at 16.55.28.jpeg" alt="Case">
+                <h3>Polo Iphone 13</h3>
+                <div class="price-label">800 ₸</div>
+                <a href="https://wa.me/87076498745" class="btn-buy">САТЫП АЛУ</a>
+                <div class="last-item">Тек 1 дана қалды!</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div style="margin-bottom: 20px;">
+            <a href="#" style="color: white; margin: 0 10px; font-size: 20px;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color: white; margin: 0 10px; font-size: 20px;"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>&copy; 2025 iPhone 13 Shop. Барлық чехолдар 800 ₸.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+    </script>
+</body>
+</html>
